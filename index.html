@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tetris</title>
+    <style>
+        :root { --rs: 1; }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html, body { width: 100%; height: 100%; overflow: hidden; background: rgba(60,60,60,1.000); }
+        #_wrapper { position: fixed; inset: 0; overflow: hidden; }
+        #_app { position: absolute; inset: 0; overflow: hidden; background: rgba(60,60,60,1.000); }
+        .ui { position: absolute; }
+        .ui-btn { border: none; outline: none; cursor: pointer; padding: 0; }
+        .ui-img > img { width: 100%; height: 100%; object-fit: fill; display: block; }
+        .ui-text { overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+    </style>
+</head>
+<body>
+    <div id="_wrapper">
+        <div id="_app">
+            <div id="GUI-HOMEPAGE" class="ui ui-img" style="left:0px;top:0px;width:100.0%;height:100.0%;background:rgba(60,60,60,1.000);">
+                <button id="play_Game" class="ui ui-btn" style="left:calc(50.0% - 80.0px * var(--rs));top:calc(100.0% - 528.0px * var(--rs));width:calc(160.0px * var(--rs));height:calc(30.0px * var(--rs));transform-origin:50% 50%;transform:scale(4.6596);background:rgba(255,255,255,1.000);">
+                    <div id="Text__TMP_" class="ui ui-text" style="left:0px;top:0px;width:100.0%;height:100.0%;display:flex;align-items:center;justify-content:center;color:rgba(50,50,50,1.000);font-size:calc(24px * var(--rs));font-family:Arial,sans-serif;pointer-events:none;user-select:none;">PLAY GAME</div>
+                </button>
+                <button id="battle_game" class="ui ui-btn" style="left:calc(50.0% - 80.0px * var(--rs));top:calc(100.0% - 324.0px * var(--rs));width:calc(160.0px * var(--rs));height:calc(30.0px * var(--rs));transform-origin:50% 50%;transform:scale(4.6596);background:rgba(255,255,255,1.000);">
+                    <div id="Text__TMP_" class="ui ui-text" style="left:0px;top:0px;width:100.0%;height:100.0%;display:flex;align-items:center;justify-content:center;color:rgba(50,50,50,1.000);font-size:calc(24px * var(--rs));font-family:Arial,sans-serif;pointer-events:none;user-select:none;">BATTLE</div>
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
